@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Compare numbers</title>
+	</head>
+	<body>
+		<h1>Number Compare</h1>
+		<button onclick="check()">Compare</button>
+		
+		<script>
+			function check(){
+				let a=parseInt(prompt("Enter first number"));
+				let b=parseInt(prompt("Enter second number"));
+				let c=parseInt(prompt("Enter third number"));
+
+				if (isNaN(a)||isNaN(c)||isNaN(b)){
+					alert("enter integers");
+				}
+				else if(a==b && b==c){
+					alert("equal numbers");
+				}
+				else{
+					alert("biggest number is: " + Math.max(a,b,c));
+				}
+				
+			}
+		</script>
+	</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Looping Through Data</title>
+    </head>
+    <body>
+        <h2>Looping Through Object and Array</h2>
+        <button onclick="printData()">Display Data</button>
+        <script>
+            function printData() {
+                // Object example
+                let person = { name: "John", age: 25, city: "New York" };
+                // 1. Using for-in loop (for objects)
+                console.log("Using for-in loop:");
+                for (let key in person) {
+                    console.log(key + ": " + person[key]);
+                }
+                // Array example
+                let fruits = ["Apple", "Banana", "Cherry"];
+                // 2. Using for-of loop (for arrays)
+                console.log("Using for-of loop:");
+                for (let fruit of fruits) {
+                    console.log(fruit);
+                }
+                // 3. Using forEach loop (for arrays)
+                console.log("Using forEach loop:");
+                fruits.forEach(function(fruit) {
+                    console.log(fruit);
+                });
+            } 
+        </script>
+    </body>
+</html>
